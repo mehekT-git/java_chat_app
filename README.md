@@ -18,3 +18,8 @@ How It Works:
 Start the Server.java file to listen on a specified port (e.g., 5500).
 Run one or more ClientGui.java or Client.java instances to connect to the server.
 Clients can send messages that are broadcast to all other connected users.
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4c318cef-4edb-4041-ad94-390ce6b8f396" />
+
+
+
